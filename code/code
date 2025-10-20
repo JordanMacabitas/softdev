@@ -1,0 +1,10 @@
+def getNameAge():
+    name = input('Enter  your name: ')
+    age = int(input('Enter your age: '))
+    return name,age
+
+def displayInfo(name,age):
+    print('Name:', name)
+    print('Age:', age)
+    name,age = getNameAge()
+    displayInfo(name,age)
